@@ -1,400 +1,280 @@
-<div align="center">
+# 👋 Hi, I'm Dhara Ruparel
 
-<!-- Capsule Render Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorStart=4c1d95&customColorEnd=0f0f1b&height=220&section=header&text=Dhara%20Ruparel&fontSize=42&fontColor=ffffff&fontAlignY=35" width="100%" alt="Header Banner" />
+\<div align="center">
 
-<!-- Typing SVG -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C084FC&center=true&vCenter=true&width=500&height=50&lines=AI+%2F+ML+Engineer;Generative+AI+Engineer;Backend+Engineer;Python+Developer" alt="Typing SVG" />
-</a>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorStart=4c1d95&customColorEnd=0f0f1b&height=220&section=header&text=Dhara%20Ruparel&fontSize=42&fontColor=ffffff&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorStart=4c1d95\&customColorEnd=0f0f1b\&height=220\&section=header\&text=Dhara%20Ruparel\&fontSize=42\&fontColor=ffffff\&fontAlignY=35)" width="100%" />
 
-<p align="center">
-  <strong>Crafting scalable backend architectures, high-performance RAG pipelines, and production-grade AI agents.</strong>
-</p>
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C084FC&center=true&vCenter=true&width=550&height=50&lines=AI%2FML+Engineer;Generative+AI+%26+LLM+Developer;AI+Systems+Evaluation;Python+Developer](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=550\&height=50\&lines=AI%2FML+Engineer;Generative+AI+%26+LLM+Developer;AI+Systems+Evaluation;Python+Developer)" alt="Typing SVG" />
+\</a>
 
-<!-- Badges Grid -->
-<div>
-  <img src="https://img.shields.io/badge/Education-B.E.%20Computer%20Engineering-4c1d95?style=for-the-badge&logo=read-the-docs&logoColor=ffffff" alt="Education Badge" />
-  <img src="https://img.shields.io/badge/Location-Ahmedabad%2C%20India-1e1b4b?style=for-the-badge&logo=google-maps&logoColor=ffffff" alt="Location Badge" />
-</div>
+**Building AI-powered applications, reliable LLM systems, and intelligent solutions for real-world problems.**
 
-<div style="margin-top: 10px;">
-  <a href="https://dhara-ruparel.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-dhara--ruparel.vercel.app-581c87?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/dhararuparel" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-dhararuparel-1e1b4b?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/dhara-ruparel" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-dhara--ruparel-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
-  </a>
-  <a href="mailto:dhararuparel16@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dhararuparel16%40gmail.com-2e1065?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
-  </a>
-</div>
+\<br/>
 
-<div style="margin-top: 15px;">
-  <img src="https://komarev.com/ghpvc/?username=dhararuparel&color=7c3aed&style=flat-square&label=Profile+Views" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/dhararuparel?style=flat-square&color=7c3aed&label=Followers" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/dhararuparel?style=flat-square&color=7c3aed&label=Stars" alt="Stars" />
-</div>
+\<img src="[https://img.shields.io/badge/AI%2FML-Engineer-4c1d95?style=for-the-badge](https://img.shields.io/badge/AI%2FML-Engineer-4c1d95?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Generative_AI-Developer-581c87?style=for-the-badge](https://img.shields.io/badge/Generative_AI-Developer-581c87?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Location-Ahmedabad%2C_India-1e1b4b?style=for-the-badge](https://img.shields.io/badge/Location-Ahmedabad%2C_India-1e1b4b?style=for-the-badge)" />
 
-</div>
+\<br/>\<br/>
+
+\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)" target="\_blank">
+\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />
+\</a>
+\<a href="[https://linkedin.com/in/dhara-ruparel](https://linkedin.com/in/dhara-ruparel)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:dhararuparel16\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+\<img src="[https://komarev.com/ghpvc/?username=dhararuparel&color=7c3aed&style=flat-square&label=Profile+Views](https://komarev.com/ghpvc/?username=dhararuparel\&color=7c3aed\&style=flat-square\&label=Profile+Views)" />
+
+\</div>
 
 ---
 
-## 👋 About Me
+## 🌐 Explore My Portfolio
 
-Computer Engineering graduate with experience building AI-powered applications, Retrieval-Augmented Generation (RAG) systems, backend APIs, and workflow automation solutions.
+\<div align="center">
 
-My primary interests are Generative AI, LLM Engineering, FastAPI, Django, Vector Search, and scalable backend development.
+\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)" target="\_blank"> \<img src="[https://img.shields.io/badge/🌐\_VISIT_MY_PORTFOLIO-Explore_My_Work-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-Explore_My_Work-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Visit My Portfolio" /> \</a>
 
-I enjoy transforming AI concepts into production-ready applications that solve real-world business problems.
+\<br/>\<br/>
 
----
+**Explore my projects, technical skills, experience, and AI/ML development journey.**
 
-## 🚀 Highlights
+🔗 [https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)
 
-*   🎓 **B.E. Computer Engineering** | CGPA: 8.55
-*   🤖 **Production-grade RAG applications** built using Gemini, FAISS, FastAPI, and Supabase
-*   ⚡ **REST APIs** developed using Django, FastAPI, PostgreSQL, and JWT Authentication
-*   🔍 **Core Expertise** in LLMs, AI Agents, Vector Databases, Semantic Search, and Prompt Engineering
-*   🐳 **Containerization & Deployment** of AI applications on Render using Docker
-*   🌱 **Actively exploring** Agentic AI, MCP, and AI Infrastructure
+\</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👩‍💻 About Me
 
-### 💻 Languages
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=py,js,html,css" alt="Languages" />
-</a>
-<br/>
-<sup><strong>Databases & Query Languages:</strong> SQL</sup>
+I'm a Computer Engineering graduate with hands-on industry experience in **AI systems evaluation, LLM benchmarking, Generative AI, and Python development**.
 
-### 🎨 Frontend
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,html,css,js" alt="Frontend" />
-</a>
+During my internship at **AirDawg Labs (Caudal AI Labs Pvt. Ltd.)**, I worked on Terminal-Bench 2, 3, and 4, along with the Sentinel SWE benchmark, developing and refining benchmark tasks to evaluate AI coding agents.
 
-### ⚙️ Backend
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask" alt="Backend" />
-</a>
-<br/>
-<sup><strong>Libraries & Concepts:</strong> Django REST Framework | REST APIs | JWT | Authentication</sup>
+My work involved designing verification tests, validating solutions, analyzing model failure patterns, and improving benchmark reliability and reproducibility.
 
-### 🗄️ Databases & Vectors
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,supabase" alt="Databases" />
-</a>
-<br/>
-<sup><strong>Vector Databases:</strong> FAISS | ChromaDB</sup>
+I also enjoy building AI-powered applications, particularly in Generative AI, Retrieval-Augmented Generation (RAG), Natural Language Processing, and Computer Vision.
 
-### 🧠 AI / ML / Generative AI
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv" alt="AI/ML" />
-</a>
-<br/>
-<sup><strong>Core Focus:</strong> LLMs | Generative AI | Prompt Engineering | AI Agents | MediaPipe | NLP | RAG | Semantic Search</sup>
-<br/>
-<sup><strong>Frameworks & Libraries:</strong> TensorFlow | PyTorch | Scikit-Learn | Pandas | NumPy | OpenCV | MediaPipe</sup>
-
-### ☁️ DevOps & Tools
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode" alt="DevOps" />
-</a>
-<br/>
-<sup><strong>Tools & Cloud:</strong> Render | Postman | Pytest | VS Code</sup>
+- 🤖 Interested in AI/ML, LLM Engineering, and Generative AI.
+- 🔍 Experience in AI agent benchmarking and evaluation.
+- 🧠 Building LLM-powered applications and RAG pipelines.
+- 🐍 Working primarily with Python and AI/ML frameworks.
+- 🚀 Interested in developing practical AI solutions that solve real-world problems.
 
 ---
 
-## 🔬 AI / ML Expertise
+## 💼 Professional Experience
 
-| Domain | Details |
-| :--- | :--- |
-| **Large Language Models** | API Integration (Gemini, OpenAI), local model orchestration, parameter tuning, token management. |
-| **Retrieval-Augmented Generation** | Advanced chunking strategies, dense/sparse hybrid search, reranking, metadata filtering. |
-| **Prompt Engineering** | Few-shot prompting, Chain-of-Thought (CoT), automated prompt optimization, system instructions. |
-| **Vector Databases** | Index optimization, high-dimensional vector search, FAISS, ChromaDB, metadata schema design. |
-| **Semantic Search** | Sentence-transformers, cross-encoders, BM25 keyword matching integration, hybrid retrievers. |
-| **Natural Language Processing** | Tokenization, text classification, Named Entity Recognition (NER), NLTK, spaCy, Hugging Face. |
-| **Computer Vision** | Face and landmark detection, motion tracking, image pre-processing, OpenCV, MediaPipe. |
-| **Deep Learning** | Artificial Neural Networks (ANNs), CNNs, training optimization, PyTorch, TensorFlow. |
-| **Machine Learning** | Supervised/unsupervised models, regression, decision trees, ensemble learning, Scikit-learn. |
-| **AI Agents** | Tool usage patterns, function calling, stateful multi-agent workflows, autonomous execution loops. |
-| **Workflow Automation** | Asynchronous job scheduling, ETL data-ingestion pipelines, event-driven architectures. |
-| **Model Deployment** | Dockerizing ML pipelines, hosting models on cloud providers, inference endpoint optimization. |
-| **Backend AI Systems** | Connecting generative AI pipelines with REST API gateways, handling rate limits, session histories. |
+### AI Systems Evaluation Intern | AirDawg Labs
+
+**Caudal AI Labs Pvt. Ltd.** | July 2026 – October 2026 | Remote
+
+- Developed and refined benchmark tasks for Terminal-Bench and Sentinel to evaluate AI agents on complex, real-world problem-solving scenarios.
+- Designed and validated test cases, verification scripts, and evaluation criteria to assess solution correctness, agent performance, and task reliability.
+- Analyzed benchmark results and model failure patterns to identify task weaknesses and improve evaluation quality and reproducibility.
+- Reviewed task instructions, test integrity, and solution validation to ensure benchmark submissions met quality standards.
+
+**Benchmark Experience:** Terminal-Bench 2, Terminal-Bench 3, Terminal-Bench 4, Sentinel SWE.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+\<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" />
+
+**Additional:** SQL
+
+### AI / ML & Generative AI
+
+- Generative AI
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Natural Language Processing (NLP)
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Prompt Engineering
+- AI Agents
+- LLM Benchmarking & Evaluation
+
+### Frameworks & Libraries
+
+\<img src="[https://skillicons.dev/icons?i=flask,django,sklearn,tensorflow,pytorch,opencv](https://skillicons.dev/icons?i=flask,django,sklearn,tensorflow,pytorch,opencv)" />
+
+**Additional:** Pandas, NumPy, FAISS, NLTK
+
+### Databases
+
+\<img src="[https://skillicons.dev/icons?i=postgres,supabase](https://skillicons.dev/icons?i=postgres,supabase)" />
+
+**Additional:** SQL
+
+### Tools & Development
+
+\<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode](https://skillicons.dev/icons?i=git,github,postman,vscode)" />
+
+**Additional:** REST APIs, OAuth, Render, Cloud Deployment
 
 ---
 
 ## 🚀 Featured Projects
 
-<details>
-<summary>📂 <strong>1. Lexara AI — Production-ready RAG knowledge platform</strong></summary>
-<br/>
+### 1. Lexara AI – LLM-Powered RAG Knowledge Platform
 
-### Overview
-Production-grade RAG platform enabling users to chat with PDFs, DOCX files, websites, and YouTube content.
+**Tech Stack:** Python, Flask, FAISS, Gemini 2.5 Flash, Supabase, Render
 
-### Key Features
-*   **Multi-source document ingestion**: Supports parsing and processing PDFs, DOCX, custom web URLs, and YouTube transcripts.
-*   **Semantic search**: Generates semantic embeddings using sentence-transformers and indexes them within a local FAISS database.
-*   **Authentication**: Implements secure OAuth and Supabase JWT authentication.
-*   **Real-time streaming**: Orchestrates context-aware, real-time conversational streaming responses utilizing Gemini 2.5 Flash.
+A Retrieval-Augmented Generation platform that enables conversational querying across multiple knowledge sources.
 
-### Engineering Details
-| Aspect | Engineering Details |
-| :--- | :--- |
-| **Stack** | Gemini 2.5 Flash, FAISS, Supabase, FastAPI, Next.js, Docker, Render |
-| **Scale** | Multi-tenant platform; supports files up to 100MB and hours of video transcription |
-| **Performance** | Sub-1.5 second retrieval & synthesis response time; optimized embedding cache |
-| **Security** | Supabase Row-Level Security (RLS) and JWT auth enforcing document access boundaries |
-| **Impact** | Speeds up cross-source research and document discovery for teams by over 75% |
-| **Repository** | [github.com/dhararuparel/lexara-ai](https://github.com/dhararuparel/lexara-ai) |
+**Key Features:**
 
-</details>
+- Developed a document ingestion pipeline supporting PDFs, DOCX files, websites, and YouTube content.
+- Implemented semantic indexing and vector-based retrieval using embeddings and FAISS.
+- Integrated Gemini 2.5 Flash APIs to generate context-aware responses grounded in retrieved information.
+- Implemented user authentication and analytics dashboards.
+- Deployed the application using Render.
 
-<details>
-<summary>📂 <strong>2. DocuMind AI — Production document management backend</strong></summary>
-<br/>
-
-### Overview
-Enterprise document management platform with AI-powered search and document processing.
-
-### Key Features
-*   **30+ REST APIs**: A robust set of 30+ highly-optimized, fully-documented REST API endpoints.
-*   **Asynchronous processing**: Offloads background document ingestion, parsing, and vector indexing to Celery workers backed by Redis.
-*   **Role-Based Access Control**: Implements fine-grained RBAC integrated with JWT token authorization.
-*   **Semantic document search**: Implements a robust RAG pipeline utilizing ChromaDB for vectorized storage and Gemini models for synthesis.
-
-### Engineering Details
-| Aspect | Engineering Details |
-| :--- | :--- |
-| **Stack** | Python, FastAPI, PostgreSQL, Redis, Celery, ChromaDB, Gemini, Docker |
-| **Scale** | Handles bulk uploads containing thousands of pages, offloaded to Celery workers |
-| **Performance** | Fast response times via index optimization; cached vector representations |
-| **Security** | Robust Role-Based Access Control (RBAC) integrated with JWT token authorization |
-| **Impact** | Enables enterprise file archives to be transformed into contextually searchable workspaces |
-| **Repository** | [github.com/dhararuparel/documind-ai](https://github.com/dhararuparel/documind-ai) |
-
-</details>
-
-<details>
-<summary>📂 <strong>3. GitHub Repository Analyzer — Repository Insights Engine</strong></summary>
-<br/>
-
-### Overview
-AI-powered repository analysis platform that generates project insights and technical summaries.
-
-### Key Features
-*   **Repository health analysis**: Integrates with the GitHub REST API to pull repository statistics, commit frequencies, issue status, and pull requests.
-*   **Contributor insights**: Analyzes developer contributions, commit patterns, and project velocity.
-*   **Automated summaries**: Uses Gemini models to perform code analysis, summarize project structures, and write automated engineering reports.
-*   **Interactive dashboard**: Visualizes output metrics through an interactive, responsive front-end dashboard built with React and Next.js.
-
-### Engineering Details
-| Aspect | Engineering Details |
-| :--- | :--- |
-| **Stack** | Gemini API, GitHub API, Python, Next.js, React, TailwindCSS |
-| **Scale** | Processes large public repositories containing thousands of commits and contributors |
-| **Performance** | Rate-limit-compliant GitHub API pagination; concurrent processing of repository folders |
-| **Security** | Encrypted OAuth tokens; secure environment variables handling developer API keys |
-| **Impact** | Automates repository onboarding, code auditing, and developer contribution reviews |
-| **Repository** | [github.com/dhararuparel/github-analyzer](https://github.com/dhararuparel/github-analyzer) |
-
-</details>
+🔗 [**Live Demo**](https://dhara-ruparel.vercel.app/) | [**GitHub Repository**](https://github.com/dhararuparel/Lexara_AI)
 
 ---
 
-## 💼 Experience
+### 2. MotionGuard – AI-Powered Surveillance & Motion Detection System
 
-### **ItechBrains Pvt. Ltd.**
-`Python Intern` • *Ahmedabad, India*  
-*Developing clean backend architectures, APIs, and automating system workflows.*
+**Tech Stack:** Python, Flask, OpenCV, PostgreSQL
 
-*   **Backend Development**: Developed backend applications using Python and Django, implementing standardized database schemas and REST APIs.
-*   **API & Integration**: Built robust and secure RESTful endpoints utilizing Django REST Framework (DRF), integrating JWT authentication.
-*   **Workflows & Automation**: Created automated background workflows, data processing pipelines, and system integrations.
-*   **Version Control & Collaboration**: Managed collaborative source code and release tracking utilizing Git and GitHub.
+A computer vision application designed for real-time motion detection and automated surveillance.
 
-**Technologies Utilized:**  
-<img src="https://img.shields.io/badge/Python-1e1b4b?style=flat-square&logo=python&logoColor=A78BFA" /> <img src="https://img.shields.io/badge/Django-1e1b4b?style=flat-square&logo=django&logoColor=A78BFA" /> <img src="https://img.shields.io/badge/PostgreSQL-1e1b4b?style=flat-square&logo=postgresql&logoColor=A78BFA" /> <img src="https://img.shields.io/badge/Pytest-1e1b4b?style=flat-square&logo=pytest&logoColor=A78BFA" /> <img src="https://img.shields.io/badge/Git-1e1b4b?style=flat-square&logo=git&logoColor=A78BFA" /> <img src="https://img.shields.io/badge/GitHub-1e1b4b?style=flat-square&logo=github&logoColor=A78BFA" />
+**Key Features:**
+
+- Developed image-processing workflows using Python and OpenCV for motion detection.
+- Implemented real-time event detection and monitoring.
+- Built RESTful APIs using Flask.
+- Integrated PostgreSQL for event logging and surveillance data management.
+- Refined image-processing pipelines to improve responsiveness and performance.
+
+🔗 [**GitHub Repository**](https://github.com/dhararuparel)
+
+---
+
+### 3. EmoSense – AI-Powered Emotion Recognition System
+
+**Tech Stack:** Python, Flask, Next.js, Streamlit, Scikit-learn, TF-IDF, NLTK, Pandas, NumPy, JavaScript
+
+An emotion recognition application designed to classify inputs into seven emotional states.
+
+**Key Features:**
+
+- Developed a seven-class emotion classification model using Logistic Regression and TF-IDF.
+- Implemented custom text preprocessing using NLTK.
+- Developed emotion prediction workflows for text, voice, and facial inputs.
+- Integrated prediction components into a unified application for emotion profiling and analytics.
+
+🔗 [**GitHub Repository**](https://github.com/dhararuparel)
 
 ---
 
 ## 🎓 Education
 
-### **Bachelor of Engineering in Computer Engineering**
-**LDRP Institute of Technology and Research**  
-*Ahmedabad, Gujarat, India* • **CGPA: 8.55 / 10.0**
+**Bachelor of Engineering – Computer Engineering**
 
-*   **Key Focus Areas**: Algorithms, Database Management Systems, Software Engineering, Deep Learning, Artificial Intelligence.
+LDRP Institute of Technology and Research, Gandhinagar
+
+2022 – 2026
+
+**CPI: 8.55 / 10**
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Highlights
 
-<div align="center">
-
-| Recognition | Details |
-| :--- | :--- |
-| **Production AI Applications** | Successfully built and launched end-to-end LLM applications utilizing advanced RAG configurations. |
-| **Production Backend Systems** | Designed backend architectures managing task queues, caching layers, and high-performance databases. |
-| **LLM Projects** | Integrated state-of-the-art Generative AI frameworks into interactive applications. |
-| **Academic Excellence** | Maintained an outstanding cumulative academic record with an 8.55 CGPA in Computer Engineering. |
-| **Cloud Deployments** | Successfully orchestrated and managed live deployments of containerized (Docker) applications. |
-| **REST API Development** | Built, documented, and tested comprehensive APIs featuring granular authentication structures. |
-| **AI Product Development** | Spearheaded AI tool implementations translating complex machine learning concepts into client-ready products. |
-
-</div>
+- Contributed to AI agent evaluation through Terminal-Bench 2, 3, and 4 and Sentinel SWE benchmark tasks.
+- Developed and deployed Lexara AI, an LLM-powered RAG knowledge platform.
+- Built multiple end-to-end applications across Generative AI, Computer Vision, Machine Learning, and Backend Development.
+- Completed internships at AirDawg Labs, iTechBrains Pvt. Ltd., and TatvaSoft Pvt. Ltd.
+- Achieved a CPI of 8.55/10 in Computer Engineering.
 
 ---
 
 ## 📜 Certifications
 
-### **NPTEL**
-*   <img src="https://img.shields.io/badge/Python_for_Data_Science-4c1d95?style=flat-square&logo=read-the-docs&logoColor=white" /> Advanced data modeling, statistics, and machine learning structures.
-*   <img src="https://img.shields.io/badge/Enhancing_Soft_Skills_and_Personality-4c1d95?style=flat-square&logo=read-the-docs&logoColor=white" /> Leadership development, communication protocols, and project collaboration.
-
-### **TCS iON**
-*   <img src="https://img.shields.io/badge/Career_Edge-312e81?style=flat-square&logo=tcs&logoColor=white" /> Professional communication, business etiquette, and corporate agility.
-
-### **Institute of Plasma Research**
-*   <img src="https://img.shields.io/badge/Project_Completion-1e3a8a?style=flat-square&logo=target&logoColor=white" /> Scientific research application and advanced software deployment.
-
-### **Future Tracks (In Progress / Scheduled)**
-*   <img src="https://img.shields.io/badge/AWS-AWS_Certified_Solutions_Architect_--_Pending-1e1b4b?style=flat-square&logo=amazonwebservices&logoColor=A78BFA" />
-*   <img src="https://img.shields.io/badge/Microsoft-Azure_AI_Engineer_Associate_--_Pending-1e1b4b?style=flat-square&logo=microsoft&logoColor=A78BFA" />
-*   <img src="https://img.shields.io/badge/Google_Cloud-GCP_Professional_Cloud_Architect_--_Pending-1e1b4b?style=flat-square&logo=googlecloud&logoColor=A78BFA" />
-*   <img src="https://img.shields.io/badge/Oracle-Oracle_Cloud_Infrastructure_Certified_Associate_--_Pending-1e1b4b?style=flat-square&logo=oracle&logoColor=A78BFA" />
-*   <img src="https://img.shields.io/badge/Cisco-DevNet_Associate_--_Pending-1e1b4b?style=flat-square&logo=cisco&logoColor=A78BFA" />
-
----
-
-## 💻 Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/dhararuparel" target="_blank">
-  <img src="https://img.shields.io/badge/LeetCode-312e81?style=for-the-badge&logo=leetcode&logoColor=A78BFA" alt="LeetCode" />
-</a>
-<a href="https://auth.geeksforgeeks.org/user/dhararuparel16" target="_blank">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-4c1d95?style=for-the-badge&logo=geeksforgeeks&logoColor=A78BFA" alt="GeeksforGeeks" />
-</a>
-<a href="https://www.hackerrank.com/dhararuparel16" target="_blank">
-  <img src="https://img.shields.io/badge/HackerRank-1e1b4b?style=for-the-badge&logo=hackerrank&logoColor=A78BFA" alt="HackerRank" />
-</a>
-<a href="https://www.codechef.com/users/dhararuparel" target="_blank">
-  <img src="https://img.shields.io/badge/CodeChef-1e3a8a?style=for-the-badge&logo=codechef&logoColor=A78BFA" alt="CodeChef" />
-</a>
-<a href="https://codeforces.com/profile/dhararuparel" target="_blank">
-  <img src="https://img.shields.io/badge/Codeforces-1d4ed8?style=for-the-badge&logo=codeforces&logoColor=A78BFA" alt="Codeforces" />
-</a>
-<a href="https://github.com/dhararuparel" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-2e1065?style=for-the-badge&logo=github&logoColor=A78BFA" alt="GitHub" />
-</a>
-
-</div>
+- **NPTEL:** Python for Data Science
+- **NPTEL:** Enhancing Soft Skills and Personality
+- **TCS iON:** Career Edge – Young Professional Program
+- **Institute of Plasma Research:** Project Completion Certificate
 
 ---
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-  <table border="0">
-    <tr>
-      <td>
-        <a href="https://github.com/dhararuparel">
-          <img src="https://github-readme-stats.vercel.app/api?username=dhararuparel&show_icons=true&bg_color=0f0f1b&title_color=c084fc&text_color=e2e8f0&icon_color=a78bfa&border_color=581c87" alt="GitHub Stats" width="400" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/dhararuparel">
-          <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhararuparel&layout=compact&bg_color=0f0f1b&title_color=c084fc&text_color=e2e8f0&icon_color=a78bfa&border_color=581c87" alt="Top Languages" width="400" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td colspan="2" align="center">
-        <a href="https://git.io/streak-stats">
-          <img src="https://github-readme-streak-stats.herokuapp.com/?user=dhararuparel&background=0f0f1b&title=c084fc&text=e2e8f0&sideNums=a78bfa&sideTitle=a78bfa&fire=a78bfa&ring=c084fc&stroke=581c87&currPlay=a78bfa" alt="GitHub Streak" width="810" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+\<div align="center">
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=dhararuparel&show_icons=true&bg_color=0f0f1b&title_color=c084fc&text_color=e2e8f0&icon_color=a78bfa&border_color=581c87](https://github-readme-stats.vercel.app/api?username=dhararuparel\&show_icons=true\&bg_color=0f0f1b\&title_color=c084fc\&text_color=e2e8f0\&icon_color=a78bfa\&border_color=581c87)" />
+
+\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=dhararuparel&layout=compact&bg_color=0f0f1b&title_color=c084fc&text_color=e2e8f0&border_color=581c87](https://github-readme-stats.vercel.app/api/top-langs/?username=dhararuparel\&layout=compact\&bg_color=0f0f1b\&title_color=c084fc\&text_color=e2e8f0\&border_color=581c87)" />
+
+\<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=dhararuparel&background=0f0f1b&title=c084fc&text=e2e8f0&sideNums=a78bfa&sideTitle=a78bfa&fire=a78bfa&ring=c084fc&stroke=581c87](https://github-readme-streak-stats.herokuapp.com/?user=dhararuparel\&background=0f0f1b\&title=c084fc\&text=e2e8f0\&sideNums=a78bfa\&sideTitle=a78bfa\&fire=a78bfa\&ring=c084fc\&stroke=581c87)" />
+
+\</div>
 
 ---
 
 ## 🐍 Contribution Snake
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dhararuparel/dhararuparel/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhararuparel/dhararuparel/output/github-contribution-grid-snake.svg">
-    <img src="https://raw.githubusercontent.com/dhararuparel/dhararuparel/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Grid Snake">
-  </picture>
-</div>
+\<div align="center">
+
+\<img src="[https://raw.githubusercontent.com/dhararuparel/dhararuparel/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/dhararuparel/dhararuparel/output/github-contribution-grid-snake-dark.svg)" alt="GitHub Contribution Snake" />
+
+\</div>
 
 ---
 
 ## 🎯 Current Focus
 
 ```yaml
-learning:
-  - Agentic AI
+interests:
+  - Generative AI
+  - Large Language Models
+  - AI Agent Evaluation
   - Advanced RAG
-  - MCP
-  - AI Infrastructure
+  - Machine Learning
+
 building:
-  - Production LLM Applications
-  - FastAPI
-  - Distributed Systems
-exploring:
-  - Cloud Deployment
-  - Open Source
+  - LLM-powered applications
+  - RAG-based knowledge systems
+  - AI/ML applications
+  - Python backend solutions
+
 open_to:
-  - AI Engineer
+  - AI/ML Engineer
+  - Generative AI Engineer
+  - LLM Developer
   - Machine Learning Engineer
-  - LLM Engineer
-  - Backend Engineer
+  - AI Evaluation Engineer
   - Python Developer
-  - Software Engineer
-  - Full Stack AI Engineer
-  - Open Source Collaboration
 ```
 
 ---
 
-## 🤝 Connect
+## 🤝 Let's Connect!
 
-<div align="center">
-  <a href="https://dhara-ruparel.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-dhara--ruparel.vercel.app-581c87?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio" />
-  </a>
-  <a href="https://github.com/dhararuparel" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-dhararuparel-1e1b4b?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
-  </a>
-  <a href="https://linkedin.com/in/dhara-ruparel" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-dhara--ruparel-1e3a8a?style=for-the-badge&logo=linkedin&logoColor=ffffff" alt="LinkedIn" />
-  </a>
-  <a href="mailto:dhararuparel16@gmail.com">
-    <img src="https://img.shields.io/badge/Email-dhararuparel16%40gmail.com-2e1065?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" />
-  </a>
-</div>
+I'm interested in connecting with AI/ML engineers, researchers, developers, and people building innovative technology products.
 
----
+\<div align="center">
 
-<div align="center">
+\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)" target="\_blank"> \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a> \<a href="[https://github.com/dhararuparel](https://github.com/dhararuparel)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://linkedin.com/in/dhara-ruparel](https://linkedin.com/in/dhara-ruparel)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:dhararuparel16\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
 
-> *"Software architecture is not about building perfect systems; it's about building systems that can evolve gracefully in production, token by token, query by query."*
+\<br/>\<br/>
 
-<br/>
+**Thanks for visiting my profile!**
 
-<!-- Capsule Render Footer Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorStart=0f0f1b&customColorEnd=4c1d95&height=120&section=footer" width="100%" alt="Footer Banner" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorStart=0f0f1b&customColorEnd=4c1d95&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorStart=0f0f1b\&customColorEnd=4c1d95\&height=120\&section=footer)" width="100%" />
 
-</div>
+\</div>

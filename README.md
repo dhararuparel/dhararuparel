@@ -4,9 +4,7 @@
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorStart=4c1d95&customColorEnd=0f0f1b&height=220&section=header&text=Dhara%20Ruparel&fontSize=42&fontColor=ffffff&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorStart=4c1d95\&customColorEnd=0f0f1b\&height=220\&section=header\&text=Dhara%20Ruparel\&fontSize=42\&fontColor=ffffff\&fontAlignY=35)" width="100%" />
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C084FC&center=true&vCenter=true&width=550&height=50&lines=AI%2FML+Engineer;Generative+AI+%26+LLM+Developer;AI+Systems+Evaluation;Python+Developer](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=550\&height=50\&lines=AI%2FML+Engineer;Generative+AI+%26+LLM+Developer;AI+Systems+Evaluation;Python+Developer)" alt="Typing SVG" />
-\</a>
+\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)"> \<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=C084FC&center=true&vCenter=true&width=550&height=50&lines=AI%2FML+Engineer;Generative+AI+%26+LLM+Developer;AI+Systems+Evaluation;Python+Developer](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&weight=600\&size=24\&pause=1000\&color=C084FC\&center=true\&vCenter=true\&width=550\&height=50\&lines=AI%2FML+Engineer;Generative+AI+%26+LLM+Developer;AI+Systems+Evaluation;Python+Developer)" alt="Typing SVG" /> \</a>
 
 **Building AI-powered applications, reliable LLM systems, and intelligent solutions for real-world problems.**
 
@@ -18,35 +16,13 @@
 
 \<br/>\<br/>
 
-\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)" target="\_blank">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Portfolio" />
-\</a>
-\<a href="[https://linkedin.com/in/dhara-ruparel](https://linkedin.com/in/dhara-ruparel)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
-\</a>
-\<a href="mailto\:dhararuparel16\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
-\</a>
+\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Portfolio-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a>
+\<a href="[https://linkedin.com/in/dhara-ruparel](https://linkedin.com/in/dhara-ruparel)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+\<a href="mailto\:dhararuparel16\@gmail.com">\<img src="[https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
 
-\<br/>\<br/>
+\<br/>
 
 \<img src="[https://komarev.com/ghpvc/?username=dhararuparel&color=7c3aed&style=flat-square&label=Profile+Views](https://komarev.com/ghpvc/?username=dhararuparel\&color=7c3aed\&style=flat-square\&label=Profile+Views)" />
-
-\</div>
-
----
-
-## 🌐 Explore My Portfolio
-
-\<div align="center">
-
-\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)" target="\_blank"> \<img src="[https://img.shields.io/badge/🌐\_VISIT_MY_PORTFOLIO-Explore_My_Work-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-Explore_My_Work-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" alt="Visit My Portfolio" /> \</a>
-
-\<br/>\<br/>
-
-**Explore my projects, technical skills, experience, and AI/ML development journey.**
-
-🔗 [https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)
 
 \</div>
 
@@ -269,7 +245,10 @@ I'm interested in connecting with AI/ML engineers, researchers, developers, and 
 
 \<div align="center">
 
-\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)" target="\_blank"> \<img src="[https://img.shields.io/badge/Portfolio-Visit_My_Website-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-Visit_My_Website-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a> \<a href="[https://github.com/dhararuparel](https://github.com/dhararuparel)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a> \<a href="[https://linkedin.com/in/dhara-ruparel](https://linkedin.com/in/dhara-ruparel)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="mailto\:dhararuparel16\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+\<a href="[https://dhara-ruparel.vercel.app/](https://dhara-ruparel.vercel.app/)">\<img src="[https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge\&logo=vercel\&logoColor=white)" />\</a>
+\<a href="[https://github.com/dhararuparel](https://github.com/dhararuparel)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>
+\<a href="[https://linkedin.com/in/dhara-ruparel](https://linkedin.com/in/dhara-ruparel)">\<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>
+\<a href="mailto\:dhararuparel16\@gmail.com">\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>
 
 \<br/>\<br/>
 
